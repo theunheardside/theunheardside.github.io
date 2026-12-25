@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Unheard Side</title>
+<meta name="claude:search" content="A magazine-style news and ideas website called The Unheard Side. Readers browse current Australian stories, under-reported world stories and practical ideas, filter them by topic, and open each article with its sources. Bright yellow and pink look with a large illustrated galah. Also a blog, online magazine or news site draft.">
+<meta name="description" content="Current Australian stories, under-reported world news and practical ideas, with sources on every story.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1017);--ink:light-dark(#2a1420,#f8ecf1);--soft:light-dark(#694f5c,#c9b0bc);--field:light-dark(#ffc91f,#4a1233);--pink:light-dark(#ffd3de,#5d1f3c);--link:light-dark(#b81a4e,#ff9db8);--line:light-dark(#2a142033,#f8ecf133);--bar:light-dark(#e0366c,#ff7fa3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,header,button,.fig,.meta,.gen b,footer,.go{font-family:Gabarito,"Trebuchet MS",sans-serif}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance;font-weight:800}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--bar);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header{background:var(--field)}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding-block:10px}
+header a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+header .logo{font-size:25px;font-weight:800}
+nav{display:flex;gap:22px}nav a:hover{text-decoration:underline}
+.hero{background:var(--field);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px;align-items:end}
+.hero .t{padding-block:clamp(24px,5vw,72px);align-self:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero h1 a{color:inherit;text-decoration:none}.hero h1 a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.hero p{font-size:19px;max-width:34em;margin:18px 0 24px}
+.hero svg{display:block;width:100%;height:auto}
+.go{display:inline-flex;min-height:48px;align-items:center;padding:0 22px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+.meta{font-size:15px;color:var(--soft);font-weight:500;margin:0}
+.hero .meta{color:var(--ink);font-size:16px;margin:0 0 14px}
+#filters{display:flex;flex-wrap:wrap;gap:8px;padding-block:32px 20px}
+button{font-size:16px;font-weight:500;min-height:44px;padding:0 18px;border-radius:99px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 24px;padding-bottom:64px}
+.card{grid-column:span 2;color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:12px}
+.card.big{grid-column:span 3}
+.card .fig{background:var(--pink);padding:22px 20px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between}
+.card.y .fig{background:var(--field)}
+.fig strong{font-size:clamp(50px,6vw,76px);line-height:.95;font-weight:800}
+.fig span{font-size:16px;line-height:1.3;font-weight:500;margin-top:14px}
+.card h2{font-size:25px}.card.big h2{font-size:30px}
+.card:hover h2{text-decoration:underline;text-decoration-thickness:2px}
+.card p{margin:0}
+.top{background:var(--field);padding-block:20px clamp(28px,4vw,56px)}
+.top h1{font-size:clamp(32px,5vw,52px);max-width:19em}
+.top p{max-width:38em;font-size:20px;line-height:1.45;margin:16px 0 0}
+.top .meta{color:var(--ink);font-size:16px;margin:0 0 10px}
+.back{font-family:Gabarito,sans-serif;color:var(--ink);display:inline-flex;min-height:44px;align-items:center;margin-bottom:10px}
+.body{display:grid;grid-template-columns:minmax(0,66ch) minmax(0,1fr);gap:0 clamp(28px,6vw,88px);padding-block:36px 64px}
+.body h2{font-size:26px;margin:34px 0 8px}
+.body p,.body li{margin:0 0 16px}.body ul{padding-left:20px}
+aside h2{margin-top:0}
+.gen{background:var(--pink);padding:22px}.gen h2{font-size:22px;margin:0 0 14px}
+.gen p{margin:0 0 14px;font-size:16px;line-height:1.5}.gen b{display:block;font-size:17px}.gen p:last-child{margin:0}
+.src{margin-top:28px;font-size:16px}.src h2{font-size:22px}.src li{margin-bottom:10px}
+.bars{margin:22px 0;display:grid;gap:10px;font-family:Gabarito,sans-serif;font-size:16px}
+.bars div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5em;gap:12px;align-items:center;line-height:1.25}
+.bars i{display:block;height:22px;background:var(--bar)}
+.bars em{font-style:normal;font-weight:700}
+.note{font-size:15px;color:var(--soft)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.about{max-width:68ch;padding-block:36px 64px}.about h2{font-size:26px;margin:30px 0 8px}
+footer{background:var(--field)}footer .w{padding-block:30px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;font-size:16px}
+footer p{margin:0;max-width:46em}footer a{color:var(--ink)}
+@media(max-width:860px){.card,.card.big{grid-column:span 3}.body{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media(max-width:600px){.hero .w{grid-template-columns:minmax(0,1fr);gap:0}.hero .t{padding-block:20px 0}.hero svg{width:88%;margin-left:auto;margin-top:8px}.card,.card.big{grid-column:1/-1}.card .fig{min-height:140px}.bars div{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 4.6em;gap:8px}}
+</style></head><body>
+<header><div class="w"><a class="logo" href="#home">The Unheard Side</a><nav aria-label="Main"><a href="#home">Stories</a><a href="#how-we-work">How we work</a></nav></div></header>
+<main id="main" tabindex="-1" style="outline:none">
+<section id="v-home">
+<div class="hero"><div class="w"><div class="t">
+<p class="meta">Australia, 24 December 2026</p>
+<h1><a href="#late-alert">Twelve homes burned. One resident says her phone alert came five hours late.</a></h1>
+<p>The fires south of Ballarat are under control. One local says the problem was raised after fires in 2024. The question is still open: what if the warning doesn’t reach you?</p>
+<a class="go" href="#late-alert">Read the story</a></div>
+<svg viewBox="0 0 640 560" role="img" aria-label="Illustration of a pink and grey galah with its head tilted, listening">
+<defs><clipPath id="hd"><path d="M150 262C140 150 215 78 318 82c110 5 172 92 166 190-3 60 40 110 92 170 30 36 42 80 42 140H150c-14-70-6-120 22-168 14-26-18-92-22-152Z"/></clipPath>
+<linearGradient id="pk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7d9f"/><stop offset="1" stop-color="#d92f66"/></linearGradient>
+<linearGradient id="gy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9b1bd"/><stop offset="1" stop-color="#7d7484"/></linearGradient></defs>
+<path d="M205 130C190 70 220 30 262 6c-4 26 2 40 14 50C284 26 312 8 350 4c-12 22-10 38 0 52 18-20 48-26 82-18-26 14-36 32-34 56 24-8 46-4 66 12-40 6-58 30-72 60Z" fill="#ffe9ee"/>
+<path d="M150 262C140 150 215 78 318 82c110 5 172 92 166 190-3 60 40 110 92 170 30 36 42 80 42 140H150c-14-70-6-120 22-168 14-26-18-92-22-152Z" fill="url(#pk)"/>
+<g clip-path="url(#hd)"><path d="M200 70C300 40 450 80 500 210c-60-60-130-78-210-70-50 5-90 0-90-70Z" fill="#ffc3d1"/>
+<path d="M430 300c20 110 90 150 190 200v90H330c-10-120 30-220 100-290Z" fill="url(#gy)"/>
+<path d="M400 420c50 50 110 80 200 104M376 480c60 40 130 62 220 74" fill="none" stroke="#5e5666" stroke-width="7" stroke-linecap="round"/>
+<path d="M172 414c40 40 110 40 160 0-20 80-20 120-6 180H140Z" fill="#b81f52" opacity=".45"/></g>
+<path d="M176 196c-52-8-104 22-112 78-4 30 8 58 28 72 4-30 22-46 48-48 34-4 56-28 58-58Z" fill="#efe6dc"/><path d="M92 346c4-30 22-46 48-48 34-4 56-28 58-58-30 30-84 26-106 106Z" fill="#c4b5a8"/>
+<path d="M132 308c-8 22 2 42 26 48 20-6 32-24 32-52-18 8-38 10-58 4Z" fill="#a89a90"/><circle cx="160" cy="222" r="6" fill="#7b6d66"/>
+<ellipse cx="262" cy="212" rx="44" ry="42" fill="#e9a3b2"/><circle cx="260" cy="212" r="27" fill="#2a1420"/><circle cx="250" cy="202" r="8" fill="#fff"/>
+<path d="M352 238c22-12 48 2 50 28 2 28-22 44-44 36" fill="none" stroke="#a81a4a" stroke-width="9" stroke-linecap="round"/>
+</svg></div></div>
+<div class="w"><div id="filters" role="group" aria-label="Filter stories by topic"></div><div id="grid"></div></div>
+</section>
+<section id="v-story" hidden></section>
+<section id="how-view" hidden><div class="top"><div class="w"><a class="back" href="#home">All stories</a><h1>How we work</h1><p>Current stories, told from the side that gets less attention, with something useful at the end.</p></div></div>
+<div class="w"><div class="about">
+<h2>What we look for</h2><p>Big Australian stories where an angle is being missed, world events that get little coverage here, and practical ideas people are already trying.</p>
+<h2>How stories are made</h2><p>These stories were written with AI from published reporting and official data. Every story links its sources, and says when the figures were current. We put the facts in our own words, keep quotes short, and link to the reporting we relied on. We don’t invent quotes, people or numbers.</p>
+<h2>Fact and opinion</h2><p>Facts come from the linked sources. “The side you may have missed” and “What it means for you” include our own view and general suggestions.</p><h2>When we get it wrong</h2><p>We fix the story and add a note saying what changed. To report a mistake, write to <mark>[CONTACT EMAIL TO ADD]</mark>.</p>
+<h2>Who publishes this</h2><p>The Unheard Side is published by <mark>[NAME OR PEN NAME TO ADD]</mark>.</p>
+<h2>Where we have been careful</h2><p>Some reports are described through another publication’s coverage, because we could not open the original. The source list says so. When sources disagree, or a study can’t prove cause, the story says that too.</p>
+<h2>In an emergency</h2><p>This site is not a warning service. Call 000 if life is at risk, and use your state’s official emergency service for warnings.</p></div></div></section>
+</main>
+<footer><div class="w"><p>The Unheard Side. Written with AI from the sources linked on each story. Not an emergency warning service.</p><a href="#how-we-work">How we work</a></div></footer>
+<script>{
+const bars=(rows,max)=>`<div class="bars">${rows.map(([a,n,l])=>`<div><span>${a}</span><i style="width:${n/max*100}%"></i><em>${l}</em></div>`).join('')}</div>`;
+const S=[
+{id:'christmas-weather',cat:'Australia',date:'25 December 2026',big:1,fig:'117 km/h',cap:'Gust at Wattamolla, south of Sydney, by 9 am on Christmas Day',
+t:'Snow, gales and 46 degrees: one country’s Christmas',d:'Sydney has its windiest Christmas Day on record while inland WA bakes. The same week, homes burned in Victoria.',
+b:`<p>By 9 am on Christmas Day, a gust of 117 km/h had been recorded at Wattamolla in the Royal National Park, and 91 km/h at Sydney Airport. Weatherzone called it Sydney’s windiest Christmas Day on record. Crawford River, near Bulahdelah, had 110 mm of rain in 24 hours.</p>
+<p>A day earlier it was snowing at Thredbo. At 8:30 am on Christmas Eve the top station felt like -11°C. Across the continent, the Christmas Day forecast inland from Onslow in Western Australia was 46 to 47°C, and WA had declared a total fire ban.</p>
+<h2>The side you may have missed</h2><p>National weather coverage follows the biggest city. But this was several emergencies at once: a coastal low in NSW, a heatwave warning in north Queensland, a tropical low in the Gulf of Carpentaria, fire danger in WA, and Victorian families who had lost homes three days before.</p>
+<p>One wild day does not tell you about long-term climate. It does show why a plan made for one hazard may not be enough.</p>
+<h2>Before you drive to lunch</h2><ul><li>Check warnings for where you’re going as well as where you are.</li><li>Stay off rock platforms and closed beaches. Waves off Sydney reached 9.1 m early on Christmas morning.</li><li>For storm or flood help in NSW, call the SES on 132 500. If life is at risk, call 000.</li></ul>
+<p class="note">Conditions as reported on the morning of 25 December. Check the Bureau of Meteorology for current warnings.</p>`,
+g:['On the road between family and friends? Share your route and arrival time with someone.','Hosting? Pick an indoor backup before guests set off, not after.','Check in on parents and neighbours. Heat and power cuts are harder on older people.'],
+s:[['Weatherzone: 117 km/h gust and severe weather warning','https://www.weatherzone.com/au/news/severe-weather-warning-for-sydney-and-nearby-areas-after-117-kmh-gust-torrential-rain/1891725'],['ABC News: Christmas Day national forecast','https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434'],['Weatherzone: Christmas Eve snow','https://www.weatherzone.com/au/news/christmas-eve-snow-falling-in-australian-high-country/1891723']]},
+{id:'ebola-congo',cat:'Unheard world',date:'25 December 2026',big:1,y:1,fig:'6,847',cap:'Confirmed deaths in the Ebola outbreak, as of 19 December',
+t:'The second-largest Ebola outbreak on record is happening now',d:'More than 13,600 cases are confirmed. Spread has been interrupted in provinces without unrest. Where unrest continues, so does the virus.',
+b:`<p>In May, health officials reported Ebola in Ituri, in the east of the Democratic Republic of the Congo. By 19 December there were 13,668 confirmed cases and 6,847 confirmed deaths, nearly all in Congo. The US Centers for Disease Control and Prevention calls it the second-largest Ebola outbreak on record.</p>
+<p>About half of the people with confirmed infections in Congo have died. This is the Bundibugyo type of the virus, and there is no approved vaccine or treatment made for it. Trials are under way: more than 600 people had joined one vaccine trial by 16 December, and more than 1,100 patients had joined a treatment trial.</p>
+<h2>The side you may have missed</h2><p>The World Health Organization’s December update includes a striking line. The virus has spread to eight provinces. In the four that are free of civil unrest, the chain of infection has been broken. In the four with ongoing unrest, people are still catching it.</p>
+<p>So this is a story about safety as much as medicine. By 17 December, WHO had confirmed 125 separate attacks on health services. Seven people were killed and 42 injured. Response workers in Nord-Kivu were on strike, and WHO lists late pay among the problems. Teams were following up 74.4% of known contacts, against a target of 95%.</p>
+<h2>What you can do</h2><ul><li>Follow the WHO outbreak updates, which are free and written for the public.</li><li>If you give, choose a group already working in eastern Congo and check how it reports its spending.</li><li>Travelling? Read Smartraveller before you book.</li></ul>
+<p class="note">Counts cover confirmed cases only. Suspected and probable cases are left out, so the true toll may be higher.</p>`,
+g:['Sharing this? Link the WHO page with it. False rumours have been part of this outbreak.','If your workplace matches donations, this is one to put forward.','You may remember the 2014 outbreak filling the news. Compare how much you have heard about this one.'],
+s:[['World Health Organization: update of 18 December 2026','https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636'],['ContagionLive, reporting CDC figures as of 19 December','https://www.contagionlive.com/view/ebola-outbreak-nears-13700-cases-as-drc-deaths-top-6800'],['Wikipedia: outbreak timeline, used for the May start date','https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic']]},
+{id:'late-alert',cat:'Australia',date:'24 December 2026',lead:1,fig:'12',cap:'Homes destroyed in the grassfires around Dereel, Victoria',
+t:'Twelve homes burned. One resident says her phone alert came five hours late.',d:'The Dereel fires are under control. The argument about how warnings reach people in the bush is not.',
+b:`<p>The grassfires began on Tuesday 22 December, south of Ballarat in Victoria. By 1 pm on Christmas Eve, authorities had counted 12 homes lost, three more damaged and 31 other buildings affected. More than 300 firefighters had responded on the first day.</p>
+<p>One resident who fled with her family’s dogs came home to find that volunteers had saved her house and left her a note. Police are investigating how the fires started.</p>
+<h2>The side you may have missed</h2><p>One woman told the ABC that an emergency alert reached her five hours after VicEmergency had told residents to leave. Another said her mobile signal comes and goes with the weather. A resident said people raised phone coverage and late alerts after fires in 2024, and that nothing had changed.</p>
+<p>Telstra says its network performed as expected, and it plans a new tower at Rokewood in early 2027. The federal government says its AusAlert service was not used, and that states decide which alert to send. The ABC said it had contacted Emergency Management Victoria for comment. We have not seen a response.</p>
+<p>These are residents’ accounts, and we have not seen a published review of the alerts. But they point to a hard question. If leaving early saves lives, who is responsible for making sure the message arrives?</p>
+<h2>Don’t depend on one phone</h2><ul><li>Decide now what will make you leave, such as a fire danger rating or a wind change, so you aren’t waiting for a text.</li><li>Keep a battery radio, and know your local ABC frequency.</li><li>Set up a call chain with neighbours, including someone with a landline or satellite service.</li><li>In Victoria, the VicEmergency Hotline is 1800 226 226. If life is at risk, call 000.</li></ul>
+<p class="note">Firefighters expect another day of heightened fire risk next week. The area was still unsafe on 24 December.</p>`,
+g:['Camping or at a festival? Save the state’s emergency app and look at the roads out before you lose signal.','Write the family plan on paper: who gets the kids, who gets the pets, where you meet.','If you have older parents in a fire area, ask what they would do if the phone never rang.'],
+s:[['ABC News: a dozen homes destroyed south of Ballarat','https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262'],['SBS News: morning bulletin, 23 December','https://www.sbs.com.au/news/podcast-episode/bushfires-continue-across-southeast-australia-morning-news-bulletin-23-december-2026/11550bx82']]},
+{id:'junior-pay',cat:'Work and money',date:'25 December 2026',y:1,fig:'2029',cap:'When 18-year-olds reach the full adult rate under three awards',
+t:'Adult at 18, but not on your payslip. That has started to change.',d:'Junior pay is being phased out for many 18 to 20-year-olds. Check which step you should be on.',
+b:`<p>At 18 you can vote, sign a lease and be tried as an adult. In retail, fast food and pharmacy, you could still be paid 70% of the adult rate for the same shift.</p>
+<p>That began to shift on 1 December 2026. After a Fair Work Commission decision in March, junior rates are being phased out for 18 to 20-year-olds who have been with their employer for more than six months.</p>
+<h2>Find your step</h2><div id="pay"></div>
+<h2>The side you may have missed</h2><p>The change has gaps. Until you pass six months in the job, the old junior rate still applies, and changing jobs starts that clock again. Workers under 18 get nothing new: the union asked for higher rates for them and the Commission said no. Hospitality is not one of the three awards.</p>
+<h2>Check your pay this week</h2><ul><li>Find your award and level on your contract or payslip.</li><li>Work out whether you passed six months before your first full pay period in December.</li><li>Compare your rate using the Fair Work Ombudsman’s free pay calculator.</li><li>On an enterprise agreement? Timing may differ, so ask payroll or your union.</li></ul>`,
+g:['A new job could mean going back to the lower rate for six months. Weigh that up before you switch.','If you manage a roster, check that December’s pay run picked up the change.','Got a teenager at work? Go through a payslip together. It takes ten minutes.'],
+s:[['SDA, the retail union: the phase-in table','https://www.sda.au/campaigns/adult-age-adult-wage/'],['On Notice: the Fair Work Commission decision explained','https://onnotice.com.au/news/adult-pay-at-18-after-six-months-on-the-job-junior-rates-for-over-18s-to-be-phased-out-in-retail-fast-food-and-pharmacy/'],['Leave Calculator: the same steps, with the award determination numbers','https://www.leavecalculator.au/guides/junior-pay-rates'],['Supernice: what changed on 1 December','https://supernice.au/news/junior-pay-rates-first-step-up-1-december-2026-retail-fast-food-pharmacy']]},
+{id:'social-media-ban',cat:'Technology',date:'25 December 2026',fig:'42.3%',cap:'Children aged 10 to 15 who still had an account six months in',
+t:'A year into the under‑16s ban, almost half of kids who kept accounts say they were never asked their age',d:'The world is watching Australia’s experiment. The results are more interesting than “it worked” or “it failed”.',
+b:`<p>Australia’s social media age limit turned one on 10 December. The eSafety Commissioner marked it with a study of 1,427 children aged 10 to 15, surveyed before the rules began and again about six months in.</p>
+<p>The share with an account fell from 49.3% to 42.3%. Among those who kept one, 44.8% said the platform never asked for an age check, and 35.7% said the check got their age wrong.</p>
+<h2>What changed, and what didn’t</h2>${bars([['Saw harmful content, before',37.9,'37.9%'],['Six months in',29.9,'29.9%'],['Cyberbullied, before',17,'17.0%'],['Six months in',13.4,'13.4%'],['Parent unaware of use, before',23.2,'23.2%'],['Six months in',28.4,'28.4%']],40)}
+<p>Overall use held steady. So did sleep, loneliness and self-esteem. The study shows change over time, and can’t prove the ban caused it.</p>
+<h2>The side you may have missed</h2><p>Ask the children and they split almost evenly: 36.3% support the limit and 35.9% oppose it. More parents now don’t know what their child is using. And use of some platforms grew, with Pinterest rising from 14.7% to 22.4%.</p>
+<h2>A better question for the dinner table</h2><p>Instead of “are you on it?”, try “what would make you tell me if something went wrong?” There are no penalties for children or parents, so nobody needs to hide a problem to avoid a fine.</p>`,
+g:['You grew up as the test group. Younger siblings may tell you things they won’t tell a parent.','Setting the first phone rules? Children in the study picked 13.7 as the right age on average. Parents said 15.3.','If your teen is 16 or over the ban doesn’t apply, but the conversation still does.'],
+s:[['MediaNama: detailed report on eSafety’s six-month evaluation. We could not open eSafety’s own paper.','https://world.medianama.com/australias-esafety-finds-fewer-children-held-social-media-accounts-but-usage-remained-steady/'],['Yahoo News: one year after the ban','https://www.yahoo.com/news/world/articles/one-australia-under-16-social-170642505.html']]},
+{id:'rent-share',cat:'Work and money',date:'25 December 2026',fig:'53%',cap:'Share of an early childhood educator’s income needed for rent in Perth',
+t:'Childcare workers would need about half their pay to rent in Perth or Sydney',d:'Students, childcare workers and pensioners are all being squeezed. One capital is doing better, and there is a reason.',
+b:`<p>Rental affordability in Australia is at its lowest since 2012, according to this year’s Rental Affordability Index. A common rule says rent becomes a strain above 30% of income. For an early childhood educator, the median rent takes 53% in Perth and 49% in Sydney.</p>
+<h2>What average renting households pay</h2>${bars([['Regional Queensland',33,'33%'],['Perth',32,'32%'],['Hobart',31,'31%'],['Greater Brisbane',30,'30%']],40)}<p class="note">Share of income spent on the median rent. The full index covers more places.</p>
+<p>Averages hide the worst of it. A single pensioner would need between 33% and 85% of their income for a one-bedroom home, depending on the city. For a single person on JobSeeker it is 52% to 136%, which means that in some places the rent is more than the whole payment.</p>
+<h2>The side you may have missed</h2><p>Rent is often framed as young against old. The index shows students, childcare workers and pensioners on the same side of the problem.</p>
+<p>Canberra is the only capital where median rents are not rated unaffordable or moderately unaffordable. The authors credit limits on how much and how often rent can rise. Higher incomes and more supply help too, so the limits may not work the same way elsewhere.</p>
+<h2>What you can do</h2><ul><li>Look up your own area in the free index.</li><li>Before accepting an increase, check your state’s rules on notice and how often rent can go up.</li><li>Your state’s tenants’ union or advice service can tell you how to challenge one.</li></ul>`,
+g:['Share houses aren’t a sure fix: student sharers were among the groups facing severe unaffordability in Sydney.','In Sydney, couples with children and one income scored worse than working single parents. Check if you qualify for rent assistance.','Plan for renting in retirement if you don’t own. A single pensioner in Sydney would need 84% of their income.'],
+s:[['SGS Economics and Planning: Rental Affordability Index 2026','https://sgsep.com.au/publications/insights/rental-affordability-index-2026'],['ABC News: rental affordability at crisis levels','https://www.abc.net.au/news/2026-11-24/rental-affordability-remains-at-crisis-levels-across-australia/107379494']]},
+{id:'borrow-the-drill',cat:'Ideas',date:'25 December 2026',y:1,fig:'$100',cap:'A year’s membership at Brunswick Tool Library, for up to 10 tools at once',
+t:'Your street doesn’t need forty drills',d:'Tool libraries turn a garage full of rarely used gear into something a whole suburb can share.',
+b:`<p>A garden set, a drill kit, a circular saw and a sander cost about $500 at a hardware store. At Brunswick Tool Library in Melbourne, $100 a year lets you borrow up to ten tools at a time, from ladders to woodworking gear.</p>
+<p>The idea is spreading beyond the inner city. This year tool libraries opened in Port Macquarie and Wauchope on the NSW mid-north coast, backed by the council, a neighbourhood service and a housing provider. Members reserve online and pick up locally.</p>
+<h2>The side you may have missed</h2><p>We talk about the cost of living as if the only answers are earning more or spending less. Sharing is a third one. It suits renters with no shed, and it brings something money doesn’t: a person nearby who knows how to use the thing.</p>
+<p>Ordinary public libraries are doing it too. Depending on the branch, you can borrow a sewing machine, a musical instrument, camping gear or a thermal camera that finds where your house leaks heat.</p>
+<h2>Try it this summer</h2><ul><li>Search your council’s name with “library of things” or “tool library”.</li><li>Take one broken item to a repair café. Many are run by volunteers.</li><li>Nothing nearby? Start with a shared list for your building or street: who owns what, and who is happy to lend it.</li></ul>
+<p class="note">Prices are from reporting earlier in 2026. Check with the library before you join.</p>`,
+g:['Moving into your first place? Borrow for the bond clean and the flat-pack.','Test an expensive hobby for the price of a library card.','Your shed is an asset. Lend the tools, or teach a workshop.'],
+s:[['Money magazine: things your library gives away','https://www.moneymag.com.au/library-of-things-save-money-free-tools-australia'],['Port Macquarie-Hastings Council: tool libraries open','https://connected.pmhc.nsw.gov.au/community/borrow-build-and-belong-tool-libraries-open-in-port-macquarie-and-wauchope/']]},
+{id:'crises-off-camera',cat:'Unheard world',date:'25 December 2026',fig:'1/30',cap:'Honduras’s score for international political will, out of 30',
+t:'Ecuador, Honduras, Mozambique: three emergencies getting little help',d:'A yearly ranking measures which crises get the least attention. Two of these had almost no media reach.',
+b:`<p>Each year the Norwegian Refugee Council ranks the world’s most neglected displacement crises. It scores how much coverage each one gets, how well the aid is funded, how hard governments are trying, and how many people have been forced from home. Sudan came first in this year’s report, which covers 2025. Further down are countries many Australians have heard little about.</p>
+<h2>How much of the aid needed was funded</h2>${bars([['Ecuador',8,'8%'],['Honduras',11,'11%'],['Mozambique',23,'23%']],100)}
+<p><b>Ecuador</b> was a new entry. The homicide rate jumped 40% in 2025. The report estimates that over 100,000 people left home that year, with extortion and gang recruitment among the causes.</p>
+<p><b>Honduras</b> has 1.6 million people in need. Criminal violence creates “invisible borders” that trap people in their own neighbourhoods. When aid agencies cut their priority lists in June 2025, Honduras was left off.</p>
+<p><b>Mozambique</b> has almost 500,000 people displaced. Conflict in the north dates from 2017, and cyclones and drought have hit the centre and south.</p>
+<h2>The side you may have missed</h2><p>Attention is one of the things being measured because it matters. A crisis that goes unseen struggles to raise money or political pressure. The report’s own conclusion is that “neglect is a choice”.</p>
+<h2>What you can do</h2><ul><li>Follow one local newsroom from a country you rarely hear about.</li><li>Ask your MP a specific question about one country. It is harder to brush off than a general one.</li><li>If you donate, consider a crisis outside the headlines.</li></ul>`,
+g:['Your feed learns from you. Search one of these countries on purpose and see what changes.','Pick one country with your kids and learn five things about it.','If you sit on a board or give through work, ask which crises never make the list.'],
+s:[['Norwegian Refugee Council: most neglected displacement crises (PDF)','https://www.nrc.no/globalassets/pdf/reports/neglected-2025/the-worlds-most-neglected-displacement-crises.pdf'],['AMES Australia: forgotten crises identified','https://amesnews.com.au/latest-articles/forgotten-displacement-crises-identified/']]}
+];
+const $=i=>document.getElementById(i),cats=['All stories',...new Set(S.map(s=>s.cat))];let cat=cats[0];
+const home=()=>{
+ $('filters').innerHTML=cats.map(c=>`<button data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+ const all=cat===cats[0],L=S.filter(s=>all?!s.lead:s.cat===cat),half=L.length===1||L.length===2||L.length===4;
+ $('grid').innerHTML=L.map((s,i)=>`<a class="card${s.y?' y':''}${half||(all&&(i<2||i>4))?' big':''}" href="#${s.id}"><div class="fig"><strong>${s.fig}</strong><span>${s.cap}</span></div><p class="meta">${s.cat}</p><h2>${s.t}</h2><p>${s.d}</p></a>`).join('')};
+$('filters').onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;home();document.querySelector(`[data-c="${c}"]`).focus()}};
+const D=['Before December 2026','1 December 2026','1 July 2027','1 December 2027','1 July 2028','1 December 2028','1 July 2029'];
+const e18=[70,75,80,85,90,95,100],e19=[80,85,90,95,100],e20=[90,95,100];
+const P={Retail:{18:e18,19:e19,20:[100]},'Fast food':{18:e18,19:e19,20:e20},Pharmacy:{18:[70,75,85,85,95,95,100],19:[80,85,95,95,100],20:e20}};
+let aw='Retail',age='18';
+const pay=()=>{const r=P[aw][age],btn=(k,v,on)=>`<button data-${k}="${v}" aria-pressed="${on}">${k==='age'?'Age ':''}${v}</button>`;
+ $('pay').innerHTML=`<div class="pick" role="group" aria-label="Award">${Object.keys(P).map(a=>btn('aw',a,a===aw)).join('')}</div><div class="pick" role="group" aria-label="Age">${['18','19','20'].map(a=>btn('age',a,a===age)).join('')}</div>`+
+ (r.length===1?'<p>In retail, 20-year-olds with more than six months’ service were already on the full adult rate.</p>':bars(r.map((n,i)=>[D[i],n,n+'%']).filter((x,i)=>!i||x[1]!==r[i-1]),100))+
+ '<p class="note">Percentage of the adult rate from the first full pay period after each date, for workers with more than six months’ service. When you have a birthday, switch to your new age. Applies to retail levels 1 to 3 and pharmacy assistant levels 1 and 2.</p>'};
+const story=s=>{$('v-story').innerHTML=`<div class="top"><div class="w"><a class="back" href="#home">All stories</a><p class="meta">${s.cat}, ${s.date}</p><h1>${s.t}</h1><p>${s.d}</p></div></div>
+<div class="w body"><article>${s.b}</article><aside><div class="gen"><h2>What it means for you</h2>${['Gen Z','Millennials','Gen X'].map((n,i)=>`<p><b>${n}</b>${s.g[i]}</p>`).join('')}</div><div class="src"><h2>Sources</h2><ul>${s.s.map(([n,u])=>`<li><a href="${u}">${n}</a></li>`).join('')}</ul><p class="note">Written with AI, and checked by AI against these sources on 25 December 2026. No person has reviewed it yet.</p></div></aside></div>`;
+ if($('pay')){pay();$('pay').onclick=e=>{const d=e.target.dataset;if(d.aw)aw=d.aw;else if(d.age)age=d.age;else return;pay();$('pay').querySelector(d.aw?`[data-aw="${aw}"]`:`[data-age="${age}"]`).focus()}}};
+const go=first=>{const h=location.hash.slice(1),s=S.find(x=>x.id===h),how=h==='how-we-work';
+ $('v-home').hidden=!!s||how;$('v-story').hidden=!s;$('how-view').hidden=!how;if(s)story(s);
+ if(first!==true){scrollTo(0,0);$('main').focus({preventScroll:true})}};
+addEventListener('hashchange',go);home();go(true);
+}</script></body></html>
