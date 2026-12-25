@@ -1,7 +1,10 @@
-// One entry per story, newest first. Rules for writing them are in EDITORIAL.md; run `node check.mjs` after any change.
+// One entry per story, newest first. Rules for writing them are in EDITORIAL.md; run `node build.mjs && node check.mjs` after any change.
 const bars=(rows,max)=>`<div class="bars">${rows.map(([a,n,l])=>`<div><span>${a}</span><i style="width:${n/max*100}%"></i><em>${l}</em></div>`).join('')}</div>`;
 const S=[
-{id:'christmas-weather',cat:'Australia',date:'25 December 2026',checked:'25 December 2026',big:1,fig:'117 km/h',cap:'Gust at Wattamolla, south of Sydney, by 9 am on Christmas Day',
+{id:'sydney-christmas-day-weather-2026',old:'christmas-weather',title:'Sydney Christmas Day weather 2026: windiest on record',
+desc:'Sydney weather on Christmas Day 2026: a 117 km/h gust, heavy rain and big surf, with snow at Thredbo the day before and extreme heat in WA.',
+kw:['sydney christmas weather 2026', 'sydney weather christmas day'],
+cat:'Australia',date:'25 December 2026',checked:'25 December 2026',big:1,fig:'117 km/h',cap:'Gust at Wattamolla, south of Sydney, by 9 am on Christmas Day',
 t:'Snow, gales and 46 degrees: one country’s Christmas',d:'Sydney has its windiest Christmas Day on record while inland WA bakes. The same week, homes burned in Victoria.',
 b:`<p>By 9 am on Christmas Day, a gust of 117 km/h had been recorded at Wattamolla in the Royal National Park, and 91 km/h at Sydney Airport. Weatherzone called it Sydney’s windiest Christmas Day on record. Crawford River, near Bulahdelah, had 110 mm of rain in 24 hours.</p>
 <p>Crews were already stretched. By Christmas Eve the NSW State Emergency Service had logged about 800 storm incidents, roughly 600 of them in Sydney. A tree fell on a home in Wentworthville and another hit a bus in Riverview. No one was hurt in either.</p>
@@ -12,7 +15,10 @@ b:`<p>By 9 am on Christmas Day, a gust of 117 km/h had been recorded at Wattamol
 <p class="note">Conditions as reported on the morning of 25 December. Check the Bureau of Meteorology for current warnings.</p>`,
 g:['On the road between family and friends? Share your route and arrival time with someone.','Hosting? Pick an indoor backup before guests set off, not after.','Check in on parents and neighbours. Heat and power cuts are harder on older people.'],
 s:[['Weatherzone: 117 km/h gust and severe weather warning','https://www.weatherzone.com/au/news/severe-weather-warning-for-sydney-and-nearby-areas-after-117-kmh-gust-torrential-rain/1891725'],['ABC News: Christmas Day national forecast','https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434'],['SBS News: Christmas weather and SES call-outs','https://www.sbs.com.au/news/article/christmas-weather-turns-wild-as-snow-hits-thredbo-ski-resort-and-sydney-set-for-coldest-christmas-in-20-years/do3fxay8c'],['Weatherzone: Christmas Eve snow','https://www.weatherzone.com/au/news/christmas-eve-snow-falling-in-australian-high-country/1891723']]},
-{id:'ebola-congo',cat:'Unheard world',date:'25 December 2026',checked:'25 December 2026',big:1,y:1,fig:'6,847',cap:'Confirmed deaths in the Ebola outbreak, as of 19 December',
+{id:'ebola-outbreak-2026-congo-update',old:'ebola-congo',title:'Ebola outbreak 2026 update: second-largest on record',
+desc:'Ebola outbreak 2026 update: more than 13,600 confirmed cases, most of them in Congo. Where it is spreading, where it has stopped, and why conflict matters.',
+kw:['ebola outbreak 2026 update', 'ebola outbreak congo'],
+cat:'Unheard world',date:'25 December 2026',checked:'25 December 2026',big:1,y:1,fig:'6,847',cap:'Confirmed deaths in the Ebola outbreak, as of 19 December',
 t:'The second-largest Ebola outbreak on record is happening now',d:'More than 13,600 cases are confirmed. Spread has been interrupted in provinces without unrest. Where unrest continues, so does the virus.',
 b:`<p>In May, health officials reported Ebola in Ituri, in the east of the Democratic Republic of the Congo. By 19 December there were 13,668 confirmed cases and 6,847 confirmed deaths, nearly all in Congo. The US Centers for Disease Control and Prevention calls it the second-largest Ebola outbreak on record.</p>
 <p>About half of the people with confirmed infections in Congo have died. This is the Bundibugyo type of the virus, and there is no approved vaccine or treatment made for it. Trials are under way: more than 600 people had joined one vaccine trial by 16 December, and more than 1,100 patients had joined a treatment trial.</p>
@@ -22,7 +28,10 @@ b:`<p>In May, health officials reported Ebola in Ituri, in the east of the Democ
 <p class="note">Counts cover confirmed cases only. Suspected and probable cases are left out, so the true toll may be higher.</p>`,
 g:['Sharing this? Link the WHO page with it. False rumours have been part of this outbreak.','If your workplace matches donations, this is one to put forward.','You may remember the 2014 outbreak filling the news. Compare how much you have heard about this one.'],
 s:[['World Health Organization: update of 18 December 2026','https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636'],['ContagionLive, reporting CDC figures as of 19 December','https://www.contagionlive.com/view/ebola-outbreak-nears-13700-cases-as-drc-deaths-top-6800'],['Wikipedia: outbreak timeline, used for the May start date','https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic']]},
-{id:'late-alert',cat:'Australia',date:'25 December 2026',checked:'25 December 2026',lead:1,hero:'The fires south of Ballarat are under control. One local says the problem was raised after fires in 2024. The question is still open: what if the warning doesn’t reach you?',fig:'12',cap:'Homes destroyed in the grassfires around Dereel, Victoria',
+{id:'dereel-fire-late-emergency-alert',old:'late-alert',title:'Dereel fire update: 12 homes lost and a late phone alert',
+desc:'Dereel fire update: 12 homes were destroyed south of Ballarat, and one resident says her emergency alert arrived five hours late. What we know so far.',
+kw:['dereel fire update', 'dereel fires', 'dereel fire today'],
+cat:'Australia',date:'25 December 2026',checked:'25 December 2026',lead:1,hero:'The fires south of Ballarat are under control. One local says the problem was raised after fires in 2024. The question is still open: what if the warning doesn’t reach you?',fig:'12',cap:'Homes destroyed in the grassfires around Dereel, Victoria',
 t:'Twelve homes burned. One resident says her phone alert came five hours late.',d:'The Dereel fires are under control. The argument about how warnings reach people in the bush is not.',
 b:`<p>The grassfires began on Tuesday 22 December, south of Ballarat in Victoria. By 1 pm on Christmas Eve, authorities had counted 12 homes lost, three more damaged and 31 other buildings affected. About 2,000 hectares burned. More than 300 firefighters had responded on the first day.</p>
 <p>One resident who fled with her family’s dogs came home to find that volunteers had saved her house and left her a note. Police are investigating how the fires started.</p>
@@ -35,7 +44,10 @@ b:`<p>The grassfires began on Tuesday 22 December, south of Ballarat in Victoria
 <p class="note">Firefighters expect another day of heightened fire risk next week. The area was still unsafe on 24 December, the latest update we found.</p>`,
 g:['Camping or at a festival? Save the state’s emergency app and look at the roads out before you lose signal.','Write the family plan on paper: who gets the kids, who gets the pets, where you meet.','If you have older parents in a fire area, ask what they would do if the phone never rang.'],
 s:[['ABC News: a dozen homes destroyed south of Ballarat','https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262'],['ABC News: rural communities on mobile failures during fires','https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354'],['SBS News: morning bulletin, 23 December','https://www.sbs.com.au/news/podcast-episode/bushfires-continue-across-southeast-australia-morning-news-bulletin-23-december-2026/11550bx82']]},
-{id:'junior-pay',cat:'Work and money',date:'25 December 2026',checked:'25 December 2026',y:1,fig:'2029',cap:'When 18-year-olds reach the full adult rate under three awards',
+{id:'junior-pay-rates-change-australia',old:'junior-pay',title:'Junior pay rates change in Australia: check your step',
+desc:'Junior pay rates in Australia are changing for many 18 to 20-year-olds in retail, fast food and pharmacy. Check your award, age and pay step.',
+kw:['junior pay rates australia', 'junior pay rates change', 'junior pay rates fast food'],
+cat:'Work and money',date:'25 December 2026',checked:'25 December 2026',y:1,fig:'2029',cap:'When 18-year-olds reach the full adult rate under three awards',
 t:'Adult at 18, but not on your payslip. That has started to change.',d:'Junior pay is being phased out for many 18 to 20-year-olds. Check which step you should be on.',
 b:`<p>At 18 you can vote, sign a lease and be tried as an adult. In retail, fast food and pharmacy, you could still be paid 70% of the adult rate for the same shift.</p>
 <p>That began to shift on 1 December 2026. After a Fair Work Commission decision in March, junior rates are being phased out for 18 to 20-year-olds who have been with their employer for more than six months.</p>
@@ -44,7 +56,10 @@ b:`<p>At 18 you can vote, sign a lease and be tried as an adult. In retail, fast
 <h2>Check your pay this week</h2><ul><li>Find your award and level on your contract or payslip.</li><li>Work out whether you passed six months before your first full pay period in December.</li><li>Compare your rate using the Fair Work Ombudsman’s free pay calculator.</li><li>On an enterprise agreement? Timing may differ, so ask payroll or your union.</li></ul>`,
 g:['A new job could mean going back to the lower rate for six months. Weigh that up before you switch.','If you manage a roster, check that December’s pay run picked up the change.','Got a teenager at work? Go through a payslip together. It takes ten minutes.'],
 s:[['SDA, the retail union: the phase-in table','https://www.sda.au/campaigns/adult-age-adult-wage/'],['On Notice: the Fair Work Commission decision explained','https://onnotice.com.au/news/adult-pay-at-18-after-six-months-on-the-job-junior-rates-for-over-18s-to-be-phased-out-in-retail-fast-food-and-pharmacy/'],['Leave Calculator: the same steps, with the award determination numbers','https://www.leavecalculator.au/guides/junior-pay-rates'],['Supernice: what changed on 1 December','https://supernice.au/news/junior-pay-rates-first-step-up-1-december-2026-retail-fast-food-pharmacy']]},
-{id:'social-media-ban',cat:'Technology',date:'25 December 2026',checked:'25 December 2026',fig:'42.3%',cap:'Children aged 10 to 15 who still had an account six months in',
+{id:'social-media-ban-australia-is-it-working',old:'social-media-ban',title:'Social media ban in Australia: is it working a year on?',
+desc:'Is the under-16 social media ban in Australia working? A study of 1,427 children shows what changed, what didn’t, and how many were never asked their age.',
+kw:['social media ban australia is it working', 'social media ban australia under 16'],
+cat:'Technology',date:'25 December 2026',checked:'25 December 2026',fig:'42.3%',cap:'Children aged 10 to 15 who still had an account six months in',
 t:'A year into the under‑16s ban, almost half of kids who kept accounts say they were never asked their age',d:'The world is watching Australia’s experiment. The results are more interesting than “it worked” or “it failed”.',
 b:`<p>Australia’s social media age limit turned one on 10 December. The eSafety Commissioner marked it with a study of 1,427 children aged 10 to 15, surveyed before the rules began and again about six months in.</p>
 <p>The share with an account fell from 49.3% to 42.3%. Among those who kept one, 44.8% said the platform never asked for an age check, and 35.7% said the check got their age wrong.</p>
@@ -54,7 +69,10 @@ b:`<p>Australia’s social media age limit turned one on 10 December. The eSafet
 <h2>A better question for the dinner table</h2><p>Instead of “are you on it?”, try “what would make you tell me if something went wrong?” There are no penalties for children or parents, so nobody needs to hide a problem to avoid a fine.</p>`,
 g:['You grew up as the test group. Younger siblings may tell you things they won’t tell a parent.','Setting the first phone rules? Children in the study picked 13.7 as the right age on average. Parents said 15.3.','If your teen is 16 or over the ban doesn’t apply, but the conversation still does.'],
 s:[['MediaNama: detailed report on eSafety’s six-month evaluation. We could not open eSafety’s own paper.','https://world.medianama.com/australias-esafety-finds-fewer-children-held-social-media-accounts-but-usage-remained-steady/'],['Yahoo News: one year after the ban','https://www.yahoo.com/news/world/articles/one-australia-under-16-social-170642505.html']]},
-{id:'rent-share',cat:'Work and money',date:'25 December 2026',checked:'25 December 2026',fig:'53%',cap:'Share of an early childhood educator’s income needed for rent in Perth',
+{id:'rental-affordability-index-2026-australia',old:'rent-share',title:'Rental Affordability Index 2026: who is hit hardest',
+desc:'The Rental Affordability Index 2026 shows childcare workers would need about half their pay for rent in Perth or Sydney. See who else is squeezed.',
+kw:['rental affordability index', 'rental affordability report'],
+cat:'Work and money',date:'25 December 2026',checked:'25 December 2026',fig:'53%',cap:'Share of an early childhood educator’s income needed for rent in Perth',
 t:'Childcare workers would need about half their pay to rent in Perth or Sydney',d:'Students, childcare workers and pensioners are all being squeezed. One capital is doing better, and there is a reason.',
 b:`<p>Rental affordability in Australia is at its lowest since 2012, according to this year’s Rental Affordability Index. A common rule says rent becomes a strain above 30% of income. For an early childhood educator, the median rent takes 53% in Perth and 49% in Sydney.</p>
 <h2>What average renting households pay</h2>${bars([['Regional Queensland',33,'33%'],['Perth',32,'32%'],['Hobart',31,'31%'],['Greater Brisbane',30,'30%']],40)}<p class="note">Share of income spent on the median rent. The full index covers more places.</p>
@@ -64,7 +82,10 @@ b:`<p>Rental affordability in Australia is at its lowest since 2012, according t
 <h2>What you can do</h2><ul><li>Look up your own area in the free index.</li><li>Before accepting an increase, check your state’s rules on notice and how often rent can go up.</li><li>Your state’s tenants’ union or advice service can tell you how to challenge one.</li></ul>`,
 g:['Share houses aren’t a sure fix: student sharers were among the groups facing severe unaffordability in Sydney.','In Sydney, couples with children and one income scored worse than working single parents. Check if you qualify for rent assistance.','Plan for renting in retirement if you don’t own. A single pensioner in Sydney would need 84% of their income.'],
 s:[['SGS Economics and Planning: Rental Affordability Index 2026','https://sgsep.com.au/publications/insights/rental-affordability-index-2026'],['ABC News: rental affordability at crisis levels','https://www.abc.net.au/news/2026-11-24/rental-affordability-remains-at-crisis-levels-across-australia/107379494']]},
-{id:'borrow-the-drill',cat:'Ideas',date:'25 December 2026',checked:'25 December 2026',y:1,fig:'$100',cap:'A year’s membership at Brunswick Tool Library, for up to 10 tools at once',
+{id:'tool-library-melbourne-nsw',old:'borrow-the-drill',title:'What is a tool library? Borrow tools in Melbourne and NSW',
+desc:'A tool library lets you borrow drills, saws and ladders for a small yearly fee. How it works in Brunswick, Melbourne and Port Macquarie, NSW.',
+kw:['tool library', 'tool library melbourne', 'tool library brunswick'],
+cat:'Ideas',date:'25 December 2026',checked:'25 December 2026',y:1,fig:'$100',cap:'A year’s membership at Brunswick Tool Library, for up to 10 tools at once',
 t:'Your street doesn’t need forty drills',d:'Tool libraries turn a garage full of rarely used gear into something a whole suburb can share.',
 b:`<p>A garden set, a drill kit, a circular saw and a sander cost about $500 at a hardware store. At Brunswick Tool Library in Melbourne, $100 a year lets you borrow up to ten tools at a time, from ladders to woodworking gear.</p>
 <p>The idea is spreading beyond the inner city. This year tool libraries opened in Port Macquarie and Wauchope on the NSW mid-north coast, backed by the council, a neighbourhood service and a housing provider. Members reserve online and pick up locally.</p>
@@ -74,7 +95,10 @@ b:`<p>A garden set, a drill kit, a circular saw and a sander cost about $500 at 
 <p class="note">Prices are from reporting earlier in 2026. Check with the library before you join.</p>`,
 g:['Moving into your first place? Borrow for the bond clean and the flat-pack.','Test an expensive hobby for the price of a library card.','Your shed is an asset. Lend the tools, or teach a workshop.'],
 s:[['Money magazine: things your library gives away','https://www.moneymag.com.au/library-of-things-save-money-free-tools-australia'],['Port Macquarie-Hastings Council: tool libraries open','https://connected.pmhc.nsw.gov.au/community/borrow-build-and-belong-tool-libraries-open-in-port-macquarie-and-wauchope/']]},
-{id:'crises-off-camera',cat:'Unheard world',date:'25 December 2026',checked:'25 December 2026',fig:'1/30',cap:'Honduras’s score for international political will, out of 30',
+{id:'neglected-humanitarian-crises-around-the-world',old:'crises-off-camera',title:'Humanitarian crises around the world getting little help',
+desc:'Which humanitarian crisis gets the least help? Three around the world that are easy to miss: Ecuador, Honduras and Mozambique, and what you can do.',
+kw:['humanitarian crisis around the world'],
+cat:'Unheard world',date:'25 December 2026',checked:'25 December 2026',fig:'1/30',cap:'Honduras’s score for international political will, out of 30',
 t:'Ecuador, Honduras, Mozambique: three emergencies getting little help',d:'A yearly ranking measures which crises get the least attention. Two of these had almost no media reach.',
 b:`<p>Each year the Norwegian Refugee Council ranks the world’s most neglected displacement crises. It scores how much coverage each one gets, how well the aid is funded, how hard governments are trying, and how many people have been forced from home. Sudan came first in this year’s report, which covers 2025. Further down are countries many Australians have heard little about.</p>
 <h2>How much of the aid needed was funded</h2>${bars([['Ecuador',8,'8%'],['Honduras',11,'11%'],['Mozambique',23,'23%']],100)}

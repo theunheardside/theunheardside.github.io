@@ -24,6 +24,15 @@ A story goes on `main` only after the publisher approves that story. `main` is t
 - Keep quotes short and credited. No images from other sites. Do not republish a source's full table.
 - Headlines state what happened, with no exaggeration.
 
+## Helping people find it
+
+- Look up what people type. Google's suggestions are free: `https://suggestqueries.google.com/complete/search?client=firefox&hl=en-AU&gl=au&q=<topic>`. Google Trends for Australia, `https://trends.google.com/trending/rss?geo=AU`, can help too, but check its date because copies can be old.
+- Pick one main phrase and up to four others that the story really answers. Save them in `kw`, main phrase first.
+- Use the main phrase naturally in the search title (`title`), the description (`desc`), the page address (`id`), the headline and the first paragraph.
+- Never stuff phrases in, promise something the story doesn't answer, or claim a search volume we can't see.
+- Choose the topic because it matters, then the words. Not the other way round.
+- Don't change an `id` once the story is live, because that breaks its links.
+
 ## Fairness and care
 
 - Keep facts apart from opinion. Our own view belongs in "The side you may have missed" and "What it means for you".
@@ -37,7 +46,7 @@ These draw on the MEAA Journalist Code of Ethics, the Australian Press Council p
 ## Adding one
 
 1. Put the new entry at the top of the list in `stories.js`, with today's date in `date` and `checked`. Only one story has `lead:1`.
-2. Run `node check.mjs` and look at the story on a phone-width and a desktop page.
+2. Run `node build.mjs`, then `node check.mjs`, and look at the story on a phone-width and a desktop page.
 3. Send it to the publisher for approval. When approved, put it on `main`.
 
 ## Corrections

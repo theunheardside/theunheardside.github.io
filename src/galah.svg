@@ -1,0 +1,15 @@
+<svg viewBox="0 0 640 560" role="img" aria-label="Illustration of a pink and grey galah with its head tilted, listening">
+<defs><clipPath id="hd"><path d="M150 262C140 150 215 78 318 82c110 5 172 92 166 190-3 60 40 110 92 170 30 36 42 80 42 140H150c-14-70-6-120 22-168 14-26-18-92-22-152Z"/></clipPath>
+<linearGradient id="pk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7d9f"/><stop offset="1" stop-color="#d92f66"/></linearGradient>
+<linearGradient id="gy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9b1bd"/><stop offset="1" stop-color="#7d7484"/></linearGradient></defs>
+<path d="M205 130C190 70 220 30 262 6c-4 26 2 40 14 50C284 26 312 8 350 4c-12 22-10 38 0 52 18-20 48-26 82-18-26 14-36 32-34 56 24-8 46-4 66 12-40 6-58 30-72 60Z" fill="#ffe9ee"/>
+<path d="M150 262C140 150 215 78 318 82c110 5 172 92 166 190-3 60 40 110 92 170 30 36 42 80 42 140H150c-14-70-6-120 22-168 14-26-18-92-22-152Z" fill="url(#pk)"/>
+<g clip-path="url(#hd)"><path d="M200 70C300 40 450 80 500 210c-60-60-130-78-210-70-50 5-90 0-90-70Z" fill="#ffc3d1"/>
+<path d="M430 300c20 110 90 150 190 200v90H330c-10-120 30-220 100-290Z" fill="url(#gy)"/>
+<path d="M400 420c50 50 110 80 200 104M376 480c60 40 130 62 220 74" fill="none" stroke="#5e5666" stroke-width="7" stroke-linecap="round"/>
+<path d="M172 414c40 40 110 40 160 0-20 80-20 120-6 180H140Z" fill="#b81f52" opacity=".45"/></g>
+<path d="M176 196c-52-8-104 22-112 78-4 30 8 58 28 72 4-30 22-46 48-48 34-4 56-28 58-58Z" fill="#efe6dc"/><path d="M92 346c4-30 22-46 48-48 34-4 56-28 58-58-30 30-84 26-106 106Z" fill="#c4b5a8"/>
+<path d="M132 308c-8 22 2 42 26 48 20-6 32-24 32-52-18 8-38 10-58 4Z" fill="#a89a90"/><circle cx="160" cy="222" r="6" fill="#7b6d66"/>
+<ellipse cx="262" cy="212" rx="44" ry="42" fill="#e9a3b2"/><circle cx="260" cy="212" r="27" fill="#2a1420"/><circle cx="250" cy="202" r="8" fill="#fff"/>
+<path d="M352 238c22-12 48 2 50 28 2 28-22 44-44 36" fill="none" stroke="#a81a4a" stroke-width="9" stroke-linecap="round"/>
+</svg>

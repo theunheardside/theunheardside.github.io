@@ -1,77 +1,17 @@
 <!DOCTYPE html>
 <html lang="en-AU"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Unheard Side</title>
-<meta name="claude:search" content="A magazine-style news and ideas website called The Unheard Side. Readers browse current Australian stories, under-reported world stories and practical ideas, filter them by topic, and open each article with its sources. Bright yellow and pink look with a large illustrated galah. Also a blog, online magazine or news site draft.">
+<title>The Unheard Side: Australian news and untold world stories</title>
 <meta name="description" content="Current Australian stories, under-reported world news and practical ideas, with sources on every story.">
+<link rel="canonical" href="https://theunheardside.github.io/">
+<meta property="og:site_name" content="The Unheard Side"><meta property="og:type" content="website"><meta property="og:title" content="The Unheard Side: Australian news and untold world stories"><meta property="og:description" content="Current Australian stories, under-reported world news and practical ideas, with sources on every story."><meta property="og:url" content="https://theunheardside.github.io/"><meta property="og:image" content="https://theunheardside.github.io/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1017);--ink:light-dark(#2a1420,#f8ecf1);--soft:light-dark(#694f5c,#c9b0bc);--field:light-dark(#ffc91f,#4a1233);--pink:light-dark(#ffd3de,#5d1f3c);--link:light-dark(#b81a4e,#ff9db8);--line:light-dark(#2a142033,#f8ecf133);--bar:light-dark(#e0366c,#ff7fa3)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
-h1,h2,h3,header,button,.fig,.meta,.gen b,footer,.go{font-family:Gabarito,"Trebuchet MS",sans-serif}
-h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance;font-weight:800}
-a{color:var(--link);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--bar);outline-offset:3px}
-.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
-header{background:var(--field)}
-header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding-block:10px}
-header a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:500}
-header .logo{font-size:25px;font-weight:800}
-nav{display:flex;gap:22px}nav a:hover{text-decoration:underline}
-.hero{background:var(--field);overflow:hidden}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px;align-items:end}
-.hero .t{padding-block:clamp(24px,5vw,72px);align-self:center}
-.hero h1{font-size:clamp(34px,5vw,52px)}
-.hero h1 a{color:inherit;text-decoration:none}.hero h1 a:hover{text-decoration:underline;text-decoration-thickness:3px}
-.hero p{font-size:19px;max-width:34em;margin:18px 0 24px}
-.hero svg{display:block;width:100%;height:auto}
-.go{display:inline-flex;min-height:48px;align-items:center;padding:0 22px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
-.meta{font-size:15px;color:var(--soft);font-weight:500;margin:0}
-.hero .meta{color:var(--ink);font-size:16px;margin:0 0 14px}
-#filters{display:flex;flex-wrap:wrap;gap:8px;padding-block:32px 20px}
-button{font-size:16px;font-weight:500;min-height:44px;padding:0 18px;border-radius:99px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-#grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 24px;padding-bottom:64px}
-.card{grid-column:span 2;color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:12px}
-.card.big{grid-column:span 3}
-.card .fig{background:var(--pink);padding:22px 20px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between}
-.card.y .fig{background:var(--field)}
-.fig strong{font-size:clamp(50px,6vw,76px);line-height:.95;font-weight:800}
-.fig span{font-size:16px;line-height:1.3;font-weight:500;margin-top:14px}
-.card h2{font-size:25px}.card.big h2{font-size:30px}
-.card:hover h2{text-decoration:underline;text-decoration-thickness:2px}
-.card p{margin:0}
-.top{background:var(--field);padding-block:20px clamp(28px,4vw,56px)}
-.top h1{font-size:clamp(32px,5vw,52px);max-width:19em}
-.top p{max-width:38em;font-size:20px;line-height:1.45;margin:16px 0 0}
-.top .meta{color:var(--ink);font-size:16px;margin:0 0 10px}
-.back{font-family:Gabarito,sans-serif;color:var(--ink);display:inline-flex;min-height:44px;align-items:center;margin-bottom:10px}
-.body{display:grid;grid-template-columns:minmax(0,66ch) minmax(0,1fr);gap:0 clamp(28px,6vw,88px);padding-block:36px 64px}
-.body h2{font-size:26px;margin:34px 0 8px}
-.body p,.body li{margin:0 0 16px}.body ul{padding-left:20px}
-aside h2{margin-top:0}
-.gen{background:var(--pink);padding:22px}.gen h2{font-size:22px;margin:0 0 14px}
-.gen p{margin:0 0 14px;font-size:16px;line-height:1.5}.gen b{display:block;font-size:17px}.gen p:last-child{margin:0}
-.src{margin-top:28px;font-size:16px}.src h2{font-size:22px}.src li{margin-bottom:10px}
-.bars{margin:22px 0;display:grid;gap:10px;font-family:Gabarito,sans-serif;font-size:16px}
-.bars div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5em;gap:12px;align-items:center;line-height:1.25}
-.bars i{display:block;height:22px;background:var(--bar)}
-.bars em{font-style:normal;font-weight:700}
-.note{font-size:15px;color:var(--soft)}
-.pick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
-.about{max-width:68ch;padding-block:36px 64px}.about h2{font-size:26px;margin:30px 0 8px}
-footer{background:var(--field)}footer .w{padding-block:30px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;font-size:16px}
-footer p{margin:0;max-width:46em}footer a{color:var(--ink)}
-@media(max-width:860px){.card,.card.big{grid-column:span 3}.body{grid-template-columns:minmax(0,1fr);gap:28px}}
-@media(max-width:600px){.hero .w{grid-template-columns:minmax(0,1fr);gap:0}.hero .t{padding-block:20px 0}.hero svg{width:88%;margin-left:auto;margin-top:8px}.card,.card.big{grid-column:1/-1}.card .fig{min-height:140px}.bars div{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 4.6em;gap:8px}}
-</style></head><body>
-<header><div class="w"><a class="logo" href="#home">The Unheard Side</a><nav aria-label="Main"><a href="#home">Stories</a><a href="#how-we-work">How we work</a></nav></div></header>
-<main id="main" tabindex="-1" style="outline:none">
-<section id="v-home">
-<div class="hero"><div class="w"><div class="t" id="lead"></div>
+<link rel="stylesheet" href="style.css">
+<script>{const u={"christmas-weather":"stories/sydney-christmas-day-weather-2026.html","ebola-congo":"stories/ebola-outbreak-2026-congo-update.html","late-alert":"stories/dereel-fire-late-emergency-alert.html","junior-pay":"stories/junior-pay-rates-change-australia.html","social-media-ban":"stories/social-media-ban-australia-is-it-working.html","rent-share":"stories/rental-affordability-index-2026-australia.html","borrow-the-drill":"stories/tool-library-melbourne-nsw.html","crises-off-camera":"stories/neglected-humanitarian-crises-around-the-world.html","how-we-work":"how-we-work.html"}[location.hash.slice(1)];if(u)location.replace(u)}</script>
+</head><body>
+<header><div class="w"><a class="logo" href="./">The Unheard Side</a><nav aria-label="Main"><a href="./">Stories</a><a href="how-we-work.html">How we work</a></nav></div></header>
+<main id="main">
+<div class="hero"><div class="w"><div class="t"><p class="meta">Australia, 25 December 2026</p><h1><a href="stories/dereel-fire-late-emergency-alert.html">Twelve homes burned. One resident says her phone alert came five hours late.</a></h1><p>The fires south of Ballarat are under control. One local says the problem was raised after fires in 2024. The question is still open: what if the warning doesn’t reach you?</p><a class="go" href="stories/dereel-fire-late-emergency-alert.html">Read the story</a></div>
 <svg viewBox="0 0 640 560" role="img" aria-label="Illustration of a pink and grey galah with its head tilted, listening">
 <defs><clipPath id="hd"><path d="M150 262C140 150 215 78 318 82c110 5 172 92 166 190-3 60 40 110 92 170 30 36 42 80 42 140H150c-14-70-6-120 22-168 14-26-18-92-22-152Z"/></clipPath>
 <linearGradient id="pk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7d9f"/><stop offset="1" stop-color="#d92f66"/></linearGradient>
@@ -86,42 +26,17 @@ footer p{margin:0;max-width:46em}footer a{color:var(--ink)}
 <path d="M132 308c-8 22 2 42 26 48 20-6 32-24 32-52-18 8-38 10-58 4Z" fill="#a89a90"/><circle cx="160" cy="222" r="6" fill="#7b6d66"/>
 <ellipse cx="262" cy="212" rx="44" ry="42" fill="#e9a3b2"/><circle cx="260" cy="212" r="27" fill="#2a1420"/><circle cx="250" cy="202" r="8" fill="#fff"/>
 <path d="M352 238c22-12 48 2 50 28 2 28-22 44-44 36" fill="none" stroke="#a81a4a" stroke-width="9" stroke-linecap="round"/>
-</svg></div></div>
-<div class="w"><div id="filters" role="group" aria-label="Filter stories by topic"></div><div id="grid"></div></div>
-</section>
-<section id="v-story" hidden></section>
-<section id="how-view" hidden><div class="top"><div class="w"><a class="back" href="#home">All stories</a><h1>How we work</h1><p>Current stories, told from the side that gets less attention, with something useful at the end.</p></div></div>
-<div class="w"><div class="about">
-<h2>What we look for</h2><p>Big Australian stories where an angle is being missed, world events that get little coverage here, and practical ideas people are already trying.</p>
-<h2>How stories are made</h2><p>These stories were written with AI from published reporting and official data. Every story links its sources, and says when the figures were current. We put the facts in our own words, keep quotes short, and link to the reporting we relied on. We don’t invent quotes, people or numbers.</p>
-<h2>Fact and opinion</h2><p>Facts come from the linked sources. “The side you may have missed” and “What it means for you” include our own view and general suggestions.</p><h2>When we get it wrong</h2><p>We fix the story and add a note saying what changed. To report a mistake, write to <a href="mailto:Kumarevanj@gmail.com">Kumarevanj@gmail.com</a>.</p>
-<h2>Who publishes this</h2><p>The Unheard Side is published by evanj, who approves stories before they go up. That is an editor’s approval, not an independent fact-check, so please tell us if you spot a mistake.</p>
-<h2>Where we have been careful</h2><p>Some reports are described through another publication’s coverage, because we could not open the original. The source list says so. When sources disagree, or a study can’t prove cause, the story says that too.</p>
-<h2>In an emergency</h2><p>This site is not a warning service. Call 000 if life is at risk, and use your state’s official emergency service for warnings.</p></div></div></section>
+</svg>
+</div></div>
+<div class="w"><div id="filters" role="group" aria-label="Filter stories by topic"><button data-c="All stories" aria-pressed="true">All stories</button><button data-c="Australia" aria-pressed="false">Australia</button><button data-c="Unheard world" aria-pressed="false">Unheard world</button><button data-c="Work and money" aria-pressed="false">Work and money</button><button data-c="Technology" aria-pressed="false">Technology</button><button data-c="Ideas" aria-pressed="false">Ideas</button></div>
+<div id="grid"><a class="card big" data-cat="Australia" href="stories/sydney-christmas-day-weather-2026.html"><div class="fig"><strong>117 km/h</strong><span>Gust at Wattamolla, south of Sydney, by 9 am on Christmas Day</span></div><p class="meta">Australia</p><h2>Snow, gales and 46 degrees: one country’s Christmas</h2><p>Sydney has its windiest Christmas Day on record while inland WA bakes. The same week, homes burned in Victoria.</p></a>
+<a class="card y big" data-cat="Unheard world" href="stories/ebola-outbreak-2026-congo-update.html"><div class="fig"><strong>6,847</strong><span>Confirmed deaths in the Ebola outbreak, as of 19 December</span></div><p class="meta">Unheard world</p><h2>The second-largest Ebola outbreak on record is happening now</h2><p>More than 13,600 cases are confirmed. Spread has been interrupted in provinces without unrest. Where unrest continues, so does the virus.</p></a>
+<a class="card" data-cat="Australia" data-lead="1" hidden href="stories/dereel-fire-late-emergency-alert.html"><div class="fig"><strong>12</strong><span>Homes destroyed in the grassfires around Dereel, Victoria</span></div><p class="meta">Australia</p><h2>Twelve homes burned. One resident says her phone alert came five hours late.</h2><p>The Dereel fires are under control. The argument about how warnings reach people in the bush is not.</p></a>
+<a class="card y" data-cat="Work and money" href="stories/junior-pay-rates-change-australia.html"><div class="fig"><strong>2029</strong><span>When 18-year-olds reach the full adult rate under three awards</span></div><p class="meta">Work and money</p><h2>Adult at 18, but not on your payslip. That has started to change.</h2><p>Junior pay is being phased out for many 18 to 20-year-olds. Check which step you should be on.</p></a>
+<a class="card" data-cat="Technology" href="stories/social-media-ban-australia-is-it-working.html"><div class="fig"><strong>42.3%</strong><span>Children aged 10 to 15 who still had an account six months in</span></div><p class="meta">Technology</p><h2>A year into the under‑16s ban, almost half of kids who kept accounts say they were never asked their age</h2><p>The world is watching Australia’s experiment. The results are more interesting than “it worked” or “it failed”.</p></a>
+<a class="card" data-cat="Work and money" href="stories/rental-affordability-index-2026-australia.html"><div class="fig"><strong>53%</strong><span>Share of an early childhood educator’s income needed for rent in Perth</span></div><p class="meta">Work and money</p><h2>Childcare workers would need about half their pay to rent in Perth or Sydney</h2><p>Students, childcare workers and pensioners are all being squeezed. One capital is doing better, and there is a reason.</p></a>
+<a class="card y big" data-cat="Ideas" href="stories/tool-library-melbourne-nsw.html"><div class="fig"><strong>$100</strong><span>A year’s membership at Brunswick Tool Library, for up to 10 tools at once</span></div><p class="meta">Ideas</p><h2>Your street doesn’t need forty drills</h2><p>Tool libraries turn a garage full of rarely used gear into something a whole suburb can share.</p></a>
+<a class="card big" data-cat="Unheard world" href="stories/neglected-humanitarian-crises-around-the-world.html"><div class="fig"><strong>1/30</strong><span>Honduras’s score for international political will, out of 30</span></div><p class="meta">Unheard world</p><h2>Ecuador, Honduras, Mozambique: three emergencies getting little help</h2><p>A yearly ranking measures which crises get the least attention. Two of these had almost no media reach.</p></a></div></div>
 </main>
-<footer><div class="w"><p>The Unheard Side, published by evanj. Written with AI from the sources linked on each story. Not an emergency warning service.</p><a href="#how-we-work">How we work</a></div></footer>
-<script src="stories.js"></script>
-<script>{
-const $=i=>document.getElementById(i),cats=['All stories',...new Set(S.map(s=>s.cat))];let cat=cats[0];
-const lead=()=>{const s=S.find(x=>x.lead);$('lead').innerHTML=`<p class="meta">${s.cat}, ${s.date}</p><h1><a href="#${s.id}">${s.t}</a></h1><p>${s.hero||s.d}</p><a class="go" href="#${s.id}">Read the story</a>`};
-const home=()=>{
- $('filters').innerHTML=cats.map(c=>`<button data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
- const all=cat===cats[0],L=S.filter(s=>all?!s.lead:s.cat===cat),n=L.length,wide=[0,Math.min(n,4),2][n%3];
- $('grid').innerHTML=L.map((s,i)=>`<a class="card${s.y?' y':''}${(i<2?i<wide:i>=n-(wide-2))?' big':''}" href="#${s.id}"><div class="fig"><strong>${s.fig}</strong><span>${s.cap}</span></div><p class="meta">${s.cat}</p><h2>${s.t}</h2><p>${s.d}</p></a>`).join('')};
-$('filters').onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;home();document.querySelector(`[data-c="${c}"]`).focus()}};
-const D=['Before December 2026','1 December 2026','1 July 2027','1 December 2027','1 July 2028','1 December 2028','1 July 2029'];
-const e18=[70,75,80,85,90,95,100],e19=[80,85,90,95,100],e20=[90,95,100];
-const P={Retail:{18:e18,19:e19,20:[100]},'Fast food':{18:e18,19:e19,20:e20},Pharmacy:{18:[70,75,85,85,95,95,100],19:[80,85,95,95,100],20:e20}};
-let aw='Retail',age='18';
-const pay=()=>{const r=P[aw][age],btn=(k,v,on)=>`<button data-${k}="${v}" aria-pressed="${on}">${k==='age'?'Age ':''}${v}</button>`;
- $('pay').innerHTML=`<div class="pick" role="group" aria-label="Award">${Object.keys(P).map(a=>btn('aw',a,a===aw)).join('')}</div><div class="pick" role="group" aria-label="Age">${['18','19','20'].map(a=>btn('age',a,a===age)).join('')}</div>`+
- (r.length===1?'<p>In retail, 20-year-olds with more than six months’ service were already on the full adult rate.</p>':bars(r.map((n,i)=>[D[i],n,n+'%']).filter((x,i)=>!i||x[1]!==r[i-1]),100))+
- '<p class="note">Percentage of the adult rate from the first full pay period after each date, for workers with more than six months’ service. When you have a birthday, switch to your new age. Applies to retail levels 1 to 3 and pharmacy assistant levels 1 and 2.</p>'};
-const story=s=>{$('v-story').innerHTML=`<div class="top"><div class="w"><a class="back" href="#home">All stories</a><p class="meta">${s.cat}, ${s.date}</p><h1>${s.t}</h1><p>${s.d}</p></div></div>
-<div class="w body"><article>${s.b}</article><aside><div class="gen"><h2>What it means for you</h2>${['Gen Z','Millennials','Gen X'].map((n,i)=>`<p><b>${n}</b>${s.g[i]}</p>`).join('')}</div><div class="src"><h2>Sources</h2><ul>${s.s.map(([n,u])=>`<li><a href="${u}">${n}</a></li>`).join('')}</ul><p class="note">Written with AI, and checked by AI against these sources on ${s.checked}. Approved by evanj.</p></div></aside></div>`;
- if($('pay')){pay();$('pay').onclick=e=>{const d=e.target.dataset;if(d.aw)aw=d.aw;else if(d.age)age=d.age;else return;pay();$('pay').querySelector(d.aw?`[data-aw="${aw}"]`:`[data-age="${age}"]`).focus()}}};
-const go=first=>{const h=location.hash.slice(1),s=S.find(x=>x.id===h),how=h==='how-we-work';
- $('v-home').hidden=!!s||how;$('v-story').hidden=!s;$('how-view').hidden=!how;if(s)story(s);
- if(first!==true){scrollTo(0,0);$('main').focus({preventScroll:true})}};
-addEventListener('hashchange',go);lead();home();go(true);
-}</script></body></html>
+<footer><div class="w"><p>The Unheard Side, published by evanj. Written with AI from the sources linked on each story. Not an emergency warning service.</p><a href="how-we-work.html">How we work</a></div></footer>
+<script src="site.js"></script></body></html>
